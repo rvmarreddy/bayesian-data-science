@@ -1,0 +1,16 @@
+numpy==1.26.4
+jax==0.4.38
+jaxlib==0.4.38
+numpyro==0.18.0
+arviz==0.23.4
+pandas==3.0.2
+matplotlib==3.10.9
+scipy==1.17.1
+seaborn==0.13.2
+xarray==2026.4.0
+h5py==3.16.0
+tqdm==4.67.3
+tabulate==0.10.0
+pillow==12.2.0
+jupyter==1.1.1
+ipykernel==7.2.0
